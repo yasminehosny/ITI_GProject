@@ -12,7 +12,7 @@ const {
   bulkImportAnimals,
 } = require("../controllers/Animal.controller");
 
-const uploadSpreadsheet = require("../middlewares/UploadSpreadsheet");
+const uploadSpreadsheet = require("../middelwares/UploadSpreadsheet");
 
 const {
   createAnimalValidator,
